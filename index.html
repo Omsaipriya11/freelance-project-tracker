@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Freelance Project Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h1>Freelance Project Tracker</h1>
+        <p>Manage your freelance projects easily</p>
+    </nav>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Projects</h3>
+                <p id="totalProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Projects</h3>
+                <p id="activeProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Budget</h3>
+                <p id="totalBudget">₹0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Add Project Section -->
+        <section class="project-form-section">
+
+            <h2>Add New Project</h2>
+
+            <form id="projectForm">
+
+                <div class="form-group">
+                    <label for="projectName">Project Name</label>
+                    <input
+                        type="text"
+                        id="projectName"
+                        placeholder="Enter project name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="clientName">Client Name</label>
+                    <input
+                        type="text"
+                        id="clientName"
+                        placeholder="Enter client name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="deadline">Deadline</label>
+                    <input
+                        type="date"
+                        id="deadline"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Budget (₹)</label>
+                    <input
+                        type="number"
+                        id="budget"
+                        placeholder="Enter budget"
+                        min="0"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Status</label>
+
+                    <select id="status">
+                        <option value="Active">Active</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    Add Project
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Project List -->
+        <section class="projects-section">
+
+            <div class="section-header">
+                <h2>My Projects</h2>
+
+                <div class="filters">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search projects..."
+                    >
+
+                    <select id="filterStatus">
+
+                        <option value="All">All Projects</option>
+
+                        <option value="Active">
+                            Active
+                        </option>
+
+                        <option value="Pending">
+                            Pending
+                        </option>
+
+                        <option value="Completed">
+                            Completed
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Projects will appear here -->
+            <div id="projectList">
+
+                <p class="empty-message">
+                    No projects added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
